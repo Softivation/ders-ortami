@@ -1,6 +1,6 @@
 # Softivation ders ortamı: Python paketleri. Sürümler sabittir; güncellemeyi Dependabot önerir, inceleyip birleştiririz.
 pymavlink==2.4.50
-numpy==2.5.4
+numpy==2.5.5
 matplotlib==3.11.2
 opencv-python-headless==4.14.0.94
 ipykernel==7.4.0
